@@ -1,0 +1,12 @@
+package modulo3_5_actividad02;
+
+import java.util.Scanner;
+
+public class Actividad02 {
+    public static void main(String[] args) throws Exception {
+        Scanner input = Scanner(System.in);
+        String nombre = input.nextLine();
+
+        System.out.println("Hola, " + nombre);
+    }
+}
