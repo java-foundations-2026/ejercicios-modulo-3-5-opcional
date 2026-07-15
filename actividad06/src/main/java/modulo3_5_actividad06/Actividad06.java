@@ -7,5 +7,10 @@ public class Actividad06 {
         Scanner input = new Scanner(System.in);
 
         // TODO: pide el nombre y muestra el saludo.
+        System.out.println("Introduce tu nombre: ");
+        String nombre = input.nextLine();
+        
+       System.out.println("Hola, " + nombre);
+        
     }
 }

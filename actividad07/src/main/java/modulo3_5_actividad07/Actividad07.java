@@ -7,5 +7,13 @@ public class Actividad07 {
         Scanner input = new Scanner(System.in);
 
         // TODO: lee la edad y calcula la edad del proximo anio.
+        System.out.println("Introduce tu edad: ");
+        int edad = input.nextInt();
+        
+        int proximaEdad = edad + 1;
+        
+        System.out.println("Edad proximo ano: " + proximaEdad);
+        
+        
     }
 }
