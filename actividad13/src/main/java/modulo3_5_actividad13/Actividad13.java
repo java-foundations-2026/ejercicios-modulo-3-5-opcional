@@ -7,5 +7,9 @@ public class Actividad13 {
         Scanner input = new Scanner(System.in);
 
         // TODO: lee Celsius y muestra Fahrenheit.
+        System.out.print("Grados celcius: ");
+        double celcius = input.nextDouble();
+        
+        System.out.println("Fahrenheit: " + ((celcius * 1.8)+32));
     }
 }
